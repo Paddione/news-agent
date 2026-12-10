@@ -5,8 +5,8 @@ import { createModelCatalog } from "../src/index.ts";
 
 const local = {
   baseUrl: "http://127.0.0.1:1919/v1",
-  model: "inkling-2-mini-sq-10",
-  contextWindow: 139264,
+  model: "qwen4-35b-a3b-abliterated",
+  contextWindow: 131072,
 };
 
 test("local catalog exposes one free model at the configured endpoint", () => {
@@ -15,7 +15,7 @@ test("local catalog exposes one free model at the configured endpoint", () => {
   assert.deepEqual(catalog.defaultModel, { provider: "local", modelId: local.model });
   const [info] = catalog.list();
   assert.equal(catalog.list().length, 1);
-  assert.equal(info.contextWindow, 139264);
+  assert.equal(info.contextWindow, 131072);
   assert.deepEqual(info.cost, { input: 0, output: 0 });
 });
 

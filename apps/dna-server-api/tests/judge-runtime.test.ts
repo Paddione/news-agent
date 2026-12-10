@@ -122,7 +122,7 @@ test("a transport failure of the judge becomes JudgeUnavailableError and drops t
 
 test("news-gpu-session exits map to skip reasons: 3 training, 5 busy 27B, else unavailable", () => {
   assert.equal(judgeUnavailableForExit(3, "gpu 0 is training").reason, "gpu_training");
-  const busy = judgeUnavailableForExit(5, "qwen38-gsq-iq3xxs.service is busy");
+  const busy = judgeUnavailableForExit(5, "qwen4-abliterated-llamacpp.service is busy");
   assert.equal(busy.reason, "gpu_busy");
   assert.match(busy.message, /gpu_busy/);
   assert.equal(judgeUnavailableForExit(4, "judge not healthy").reason, "judge_unavailable");

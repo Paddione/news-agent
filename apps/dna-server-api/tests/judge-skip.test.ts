@@ -63,7 +63,7 @@ test("a busy 27B skips the sweep as gpu_busy so the next tick retries", async ()
   });
   const app = await openApp(config, {
     decide: async () => {
-      throw new JudgeUnavailableError("gpu_busy", "qwen38-gsq-iq3xxs.service is busy");
+      throw new JudgeUnavailableError("gpu_busy", "qwen4-abliterated-llamacpp.service is busy");
     },
   });
   try {

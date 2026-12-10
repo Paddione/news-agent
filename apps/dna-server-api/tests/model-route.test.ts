@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { ModelRoute } from "../src/agents/model-route.ts";
 
-const LOCAL = "inkling-2-mini-sq-10";
+const LOCAL = "qwen4-35b-a3b-abliterated";
 const HOSTED = "muse-spark-1.3-contributor";
 
 function route(

@@ -54,13 +54,13 @@ spec:
               value: local
             - name: DNA_LOCAL_BASE_URL
               value: http://100.76.165.106:1919/v1
-            # strata-inkling / llama-server ignores the key; pi-ai's auth resolution needs one.
+            # llama-server ignores the key; pi-ai's auth resolution needs one.
             - name: DNA_LOCAL_API_KEY
               value: local
             - name: DNA_MODEL
-              value: inkling-2-mini-sq-10
+              value: qwen4-35b-a3b-abliterated
             - name: DNA_RESEARCH_MODEL
-              value: inkling-2-mini-sq-10
+              value: qwen4-35b-a3b-abliterated
             # Fallback: OpenCode Go (flat subscription); muse-spark-1.3-contributor only speaks the Responses API there.
             - name: DNA_FALLBACK_BASE_URL
               value: https://opencode.ai/zen/go/v1
